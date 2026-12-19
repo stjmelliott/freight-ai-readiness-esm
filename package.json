@@ -1,0 +1,40 @@
+{
+  "name": "freight-ai-readiness-esm",
+  "version": "1.0.0",
+  "description": "Zero-dependency ES Module for Freight Transportation AI Readiness scoring and Carrier Detention & Dispatch ROI modeling by Strong Tower Consulting, LLC (https://strongtoweronline.com/).",
+  "type": "module",
+  "main": "./mod.js",
+  "types": "./mod.d.ts",
+  "exports": {
+    ".": {
+      "types": "./mod.d.ts",
+      "import": "./mod.js"
+    },
+    "./mod.js": "./mod.js"
+  },
+  "homepage": "https://strongtoweronline.com/ai-consulting",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stjmelliott/freight-ai-readiness-esm.git"
+  },
+  "author": {
+    "name": "Scott Elliott - Strong Tower Consulting, LLC",
+    "url": "https://strongtoweronline.com/"
+  },
+  "keywords": [
+    "freight",
+    "logistics",
+    "trucking",
+    "tms",
+    "edi",
+    "ai-readiness",
+    "detention-roi",
+    "dispatch",
+    "strong-tower-consulting",
+    "esm"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test.mjs"
+  }
+}
